@@ -1,0 +1,226 @@
+/* 管理端主题：深色侧栏 + 浅色内容区 */
+QWidget {
+    font-family: "Microsoft YaHei UI", "Microsoft YaHei", sans-serif;
+    font-size: 13px;
+    color: #1f2937;
+}
+
+#root {
+    background: #f4f6fb;
+}
+
+/* 标题栏 */
+#titleBar {
+    background: #111827;
+    border-bottom: 1px solid #1f2937;
+}
+#titleText {
+    color: #f8fafc;
+    font-size: 14px;
+    font-weight: 600;
+}
+#titleSub {
+    color: #94a3b8;
+    font-size: 11px;
+}
+#winButton {
+    color: #cbd5e1;
+    background: transparent;
+    border: none;
+    font-size: 15px;
+    padding: 6px 14px;
+}
+#winButton:hover {
+    background: #1f2937;
+}
+#closeButton {
+    color: #cbd5e1;
+    background: transparent;
+    border: none;
+    font-size: 15px;
+    padding: 6px 16px;
+}
+#closeButton:hover {
+    background: #dc2626;
+    color: #ffffff;
+}
+
+/* 侧栏 */
+#sidebar {
+    background: #111827;
+}
+#brand {
+    color: #f8fafc;
+    font-size: 17px;
+    font-weight: 700;
+    padding: 10px 0 2px 0;
+}
+#brandSub {
+    color: #6b7a94;
+    font-size: 11px;
+    padding-bottom: 10px;
+}
+#navButton {
+    color: #c3cddd;
+    background: transparent;
+    border: none;
+    border-radius: 8px;
+    text-align: left;
+    padding: 10px 14px;
+    font-size: 13.5px;
+}
+#navButton:hover {
+    background: #1b2537;
+    color: #ffffff;
+}
+#navButton:checked {
+    background: #2563eb;
+    color: #ffffff;
+    font-weight: 600;
+}
+#sideFoot {
+    color: #4b5a72;
+    font-size: 11px;
+    padding: 10px 14px;
+}
+
+/* 页面通用 */
+#pageTitle {
+    font-size: 20px;
+    font-weight: 700;
+    color: #0f172a;
+}
+#pageSubtitle {
+    color: #6b7280;
+    font-size: 12px;
+}
+#searchBox {
+    border: 1px solid #d7dce6;
+    border-radius: 8px;
+    padding: 6px 10px;
+    background: #ffffff;
+}
+#searchBox:focus {
+    border-color: #2563eb;
+}
+
+/* 卡片 */
+#statCard {
+    background: #ffffff;
+    border: 1px solid #e6eaf2;
+    border-radius: 12px;
+}
+#statCaption {
+    color: #6b7280;
+    font-size: 12px;
+}
+#statValue {
+    color: #0f172a;
+    font-size: 28px;
+    font-weight: 700;
+}
+#statUnit {
+    color: #94a3b8;
+    font-size: 12px;
+    padding-bottom: 6px;
+}
+
+QGroupBox {
+    background: #ffffff;
+    border: 1px solid #e6eaf2;
+    border-radius: 12px;
+    margin-top: 14px;
+    padding-top: 8px;
+    font-weight: 600;
+    color: #374151;
+}
+QGroupBox::title {
+    subcontrol-origin: margin;
+    left: 16px;
+    padding: 0 6px;
+}
+
+/* 按钮 */
+QPushButton {
+    background: #ffffff;
+    border: 1px solid #d7dce6;
+    border-radius: 8px;
+    padding: 7px 14px;
+    color: #334155;
+}
+QPushButton:hover {
+    border-color: #2563eb;
+    color: #2563eb;
+}
+QPushButton:pressed {
+    background: #eff4ff;
+}
+#primaryButton {
+    background: #2563eb;
+    border: 1px solid #2563eb;
+    color: #ffffff;
+    font-weight: 600;
+}
+#primaryButton:hover {
+    background: #1d4ed8;
+}
+#dangerButton {
+    color: #b91c1c;
+    border-color: #f3c5c5;
+}
+#dangerButton:hover {
+    background: #fef2f2;
+    border-color: #dc2626;
+    color: #dc2626;
+}
+
+/* 表格 */
+QTableView, QTableWidget {
+    background: #ffffff;
+    alternate-background-color: #f8fafc;
+    border: 1px solid #e6eaf2;
+    border-radius: 10px;
+    gridline-color: #eef1f6;
+    selection-background-color: #dbeafe;
+    selection-color: #1e3a8a;
+}
+QHeaderView::section {
+    background: #f6f8fc;
+    color: #64748b;
+    border: none;
+    border-bottom: 1px solid #e6eaf2;
+    padding: 8px 6px;
+    font-weight: 600;
+}
+QTableView::item {
+    padding: 4px 6px;
+}
+
+/* 输入控件 */
+QLineEdit, QComboBox, QDateTimeEdit, QSpinBox, QPlainTextEdit, QListWidget {
+    background: #ffffff;
+    border: 1px solid #d7dce6;
+    border-radius: 8px;
+    padding: 5px 8px;
+    selection-background-color: #dbeafe;
+}
+QComboBox::drop-down, QDateTimeEdit::drop-down {
+    border: none;
+    width: 20px;
+}
+QListWidget {
+    padding: 4px;
+}
+
+/* 状态栏 */
+#statusBar {
+    background: #ffffff;
+    border-top: 1px solid #e6eaf2;
+    color: #64748b;
+    font-size: 12px;
+    padding: 4px 16px;
+}
+#statusDot {
+    color: #16a34a;
+    font-size: 14px;
+}
